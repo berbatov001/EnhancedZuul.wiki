@@ -1,4 +1,4 @@
-# 欢迎使用 EnhancedZuul
+# EnhancedZuul简介
 EnhancedZuul是在Netflix Zuul 1.x的基础上封装的一个轻量级网关。
 相比于Spring Cloud Zuul，它采用Nacos作为注册中心，EnhancedRibbon作为注册发现以及与下游微服务之间的通信工具。同时使用Sentinel作为限流组件。  
 EnhancedZuul和EnhancedRibbon一起组成了比较完整的微服务框架，简单、快速、轻量级。
